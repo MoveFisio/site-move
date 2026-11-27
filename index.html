@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MOVE Fisioterapia &amp; Performance | Porto Seguro-BA</title>
+<meta property="og:title" content="MOVE Fisioterapia &amp; Performance | Porto Seguro-BA">
+<meta property="og:image" content="https://movefisiopsba.com.br/fotos/hero.jpg">
+<meta property="og:url" content="https://movefisiopsba.com.br/">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://movefisiopsba.com.br/">
+<meta name="description" content="MOVE Fisioterapia & Performance em Porto Seguro-BA: fisioterapia esportiva e ortopédica, quiropraxia, pré e pós-operatório e recovery esportivo. Desde 2016.">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE  occasion moderna: clínica de movimento atual, confiante e leve
+   IDEA   estúdio de fisioterapia contemporâneo: muito branco, verde da marca em campos claros, fotos de atendimento real
+   PICTURE fotos da MOVE em molduras arredondadas e circulares; faixa corrida com as dores que tratamos
+   COLOUR branco, lima da logo #c8d400 em campos grandes, chumbo #34383d em faixas, cartões e botões de destaque
+   TYPE   Instrument Sans 600 títulos grandes, 400 no texto
+   LAYOUT laptop: título enorme à esquerda, duas fotos à direita; seções em faixas brancas e verdes; celular: empilha */
+:root{color-scheme:light;--bg:#ffffff;--ink:#34383d;--text:#3d4146;--mute:#6b6f74;--mint:#f3f6dc;--mint2:#e9efbd;--lime:#c8d400;--lime2:#b5c000;--chumbo:#34383d;--chumbo2:#44494f;--line:#e3e5df}
+:root[data-theme=dark]{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:110px}
+body{margin:0;background:var(--bg);color:var(--text);font:400 17px/1.6 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+img{max-width:100%;display:block}
+.band{padding-block:clamp(56px,8vw,112px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1200px;margin:0 auto}
+h1,h2,h3{color:var(--ink);font-weight:600;line-height:1.02;letter-spacing:-.035em;margin:0;text-wrap:balance}
+h1{font-size:clamp(44px,6.4vw,88px)}
+h2{font-size:clamp(32px,4vw,54px)}
+h3{font-size:21px;letter-spacing:-.015em;line-height:1.2}
+p{margin:0}
+.mute{color:var(--mute)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;border-radius:999px;font-weight:600;text-decoration:none;font-size:16px;white-space:nowrap;border:1.5px solid var(--ink);transition:transform .15s,background .2s}
+.btn:hover{transform:translateY(-1px)}
+.btn.go{background:var(--lime);border-color:var(--lime);color:var(--ink)}
+.btn.go:hover{background:var(--lime2);border-color:var(--lime2)}
+.btn.out{color:var(--ink);background:#fff}
+.btn.out:hover{background:var(--mint)}
+.btn.deep{background:var(--ink);color:#fff}
+.btn:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+.notice{background:var(--chumbo);color:var(--lime);text-align:center;font-size:14.5px;font-weight:600;padding:9px 16px}
+.notice a{text-underline-offset:3px}
+header{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:24px;padding:14px max(5vw,16px);flex-wrap:wrap}
+.logo{text-decoration:none;color:var(--ink);display:flex;align-items:baseline;gap:10px}
+.logo b{font-size:25px;font-weight:700;letter-spacing:.04em}
+.logo small{font-size:12.5px;color:var(--mute)}
+nav{display:flex;gap:6px 26px;margin-left:auto;flex-wrap:wrap;font-size:15px;font-weight:500}
+nav a{text-decoration:none;color:var(--text)}
+nav a:hover{color:var(--ink);text-decoration:underline;text-underline-offset:5px}
+header .btn{min-height:44px;padding:0 20px;font-size:15px}
+/* fotos */
+.ph{position:relative;overflow:hidden;background:var(--mint);border-radius:28px}
+.ph img{width:100%;height:100%;object-fit:cover;object-position:center 30%}
+.ph.empty::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 70% 25%,rgba(200,212,0,.55),transparent 55%),linear-gradient(160deg,#eef2cc,#dfe6a8)}
+.ph.empty::after{content:attr(data-alt);position:absolute;left:16px;bottom:14px;font-size:12.5px;font-weight:600;color:var(--ink);background:#fff;padding:5px 12px;border-radius:999px}
+.round{border-radius:50%}
+/* hero */
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,4vw,64px);align-items:center}
+.hero .lead{font-size:clamp(18px,1.7vw,21px);color:var(--mute);margin-top:24px;max-width:28em}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
+.rating{display:flex;align-items:center;gap:10px;margin-top:30px;font-size:15px;color:var(--mute)}
+.rating b{color:var(--ink)}
+.stars{color:#d9a400;letter-spacing:2px}
+.pics{display:grid;grid-template-columns:1.25fr 1fr;gap:14px;height:clamp(380px,44vw,560px)}
+.pics .ph:nth-child(2){margin-top:60px}
+/* faixa */
+.ticker{background:var(--lime);overflow:hidden;padding:18px 0}
+.track{display:flex;gap:44px;width:max-content;animation:roll 38s linear infinite}
+.track span{font-size:clamp(20px,2.2vw,28px);font-weight:600;color:var(--ink);letter-spacing:-.02em;white-space:nowrap;display:flex;align-items:center;gap:44px}
+.track span::after{content:"";width:10px;height:10px;border-radius:50%;background:var(--chumbo)}
+@keyframes roll{to{transform:translateX(-50%)}}
+/* tratamentos */
+.head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap}
+.head p{max-width:28em}
+.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:44px}
+.card{background:var(--chumbo);color:#e4e6e1;border-radius:24px;padding:26px 24px;display:flex;flex-direction:column;gap:10px;min-height:220px;text-decoration:none;transition:background .2s}
+.card:hover{background:var(--chumbo2)}
+.card .ico{width:44px;height:44px;border-radius:50%;background:var(--lime);display:grid;place-items:center}
+.card .ico svg{width:22px;height:22px}
+.card h3{color:#fff}.card p{color:#b9bcb6;font-size:15px}
+.card .more{margin-top:auto;font-weight:600;color:var(--lime);font-size:14.5px}
+/* primeira consulta */
+.first{background:var(--lime)}
+.offer{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:#fff;border-radius:32px;overflow:hidden}
+.offer .ph{border-radius:0;min-height:420px}
+.offer .body{padding:clamp(28px,4vw,52px)}
+.pill{display:inline-block;background:var(--chumbo);color:var(--lime);font-weight:600;font-size:14px;padding:6px 14px;border-radius:999px}
+.checks{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:12px}
+.checks li{display:grid;grid-template-columns:26px minmax(0,1fr);gap:10px;align-items:start}
+.checks li::before{content:"";width:22px;height:22px;margin-top:2px;border-radius:50%;background:var(--chumbo) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12.5l4 4 8-9' fill='none' stroke='%23c8d400' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/16px no-repeat}
+/* método */
+.method{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin-top:48px}
+.method .num{width:84px;height:84px;border-radius:50%;background:var(--lime);color:var(--ink);display:grid;place-items:center;font-size:34px;font-weight:600;letter-spacing:-.03em}
+.method small{display:block;margin-top:20px;color:var(--mute);font-weight:600;font-size:14px}
+.method h3{margin-top:6px}
+.method p{color:var(--mute);font-size:15.5px;margin-top:8px}
+/* quiropraxia */
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:center}
+.split .ph{aspect-ratio:4/5;max-height:620px}
+.ph video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 30%;opacity:0;transition:opacity .6s}.ph video.on{opacity:1}.quiro img{object-position:center 25%}
+
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.tags span{border:1.5px solid var(--line);border-radius:999px;padding:7px 14px;font-size:15px;font-weight:500;color:var(--ink)}
+.note{font-size:14.5px;color:var(--mute);margin-top:18px;padding-left:14px;border-left:3px solid var(--lime)}
+/* frase */
+.big{background:var(--chumbo)}
+.big p.q{font-size:clamp(28px,3.6vw,48px);font-weight:600;letter-spacing:-.03em;line-height:1.12;color:var(--lime);max-width:22em}
+.big p.by{margin-top:22px;color:#e4e6e1;font-weight:500}
+.bigrow{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,72px);align-items:center}.bigrow .ph{aspect-ratio:4/5;max-height:560px}.bigrow .ph img{object-position:center 12%}
+/* depoimentos */
+.revs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:44px}
+.revs figure{margin:0;background:#fff;border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:14px}
+.revs blockquote{margin:0;font-size:20px;font-weight:600;line-height:1.35;color:var(--ink);letter-spacing:-.01em}
+.revs figcaption{color:var(--mute);font-size:14px;margin-top:auto}
+/* recovery */
+.recov .split .ph{aspect-ratio:5/4}
+/* local */
+.loc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:16px;margin-top:44px}
+.loccard{background:#fff;border:2px solid var(--chumbo);border-radius:28px;padding:32px}
+.loccard .pill{background:var(--lime);color:var(--ink)}
+.loccard h3{margin-top:16px;font-size:26px}
+.info{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:12px 22px;margin:22px 0 0}
+.info dt{font-weight:600;color:var(--ink)}
+.info dd{margin:0;color:var(--mute)}
+.loc .ph{min-height:380px}
+details{border-bottom:1.5px solid var(--line);padding:20px 0}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;font-weight:600;font-size:19px;color:var(--ink)}
+summary::after{content:"+";font-size:26px;line-height:1;font-weight:400}
+details[open] summary::after{content:"−"}
+details p{color:var(--mute);margin-top:10px}
+.final{background:var(--lime);color:var(--ink);text-align:center}
+.final h2{color:var(--ink)}
+.final .ctas{justify-content:center}
+.final .btn.out{background:transparent;color:var(--ink);border-color:var(--ink)}.final .btn.go{background:var(--chumbo);border-color:var(--chumbo);color:var(--lime)}
+footer{background:var(--chumbo);font-size:15px;color:#b9bcb6}
+footer .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:28px}
+footer b{display:block;color:var(--lime);margin-bottom:8px}
+footer a{text-decoration:none}
+.fine{font-size:13.5px;margin-top:32px;border-top:1px solid #4d5258;padding-top:18px}
+.wa{position:fixed;right:16px;bottom:16px;z-index:6;box-shadow:0 10px 26px rgba(52,56,61,.25)}
+@media(max-width:980px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.method{grid-template-columns:repeat(2,minmax(0,1fr))}.revs{grid-template-columns:minmax(0,1fr)}nav{display:none}}
+@media(max-width:760px){.bigrow .ph{aspect-ratio:4/5;max-height:520px}.hero .wrap,.split,.offer,.loc,.bigrow{grid-template-columns:minmax(0,1fr)}.pics{height:340px}.pics .ph:nth-child(2){margin-top:40px}.offer .ph{min-height:260px}.split .ph{aspect-ratio:4/3}.split .ph.quiro{aspect-ratio:4/5;max-height:560px}.loc .ph{min-height:240px}}
+@media(max-width:600px){.cards,.method{grid-template-columns:minmax(0,1fr)}.card{min-height:0}.method .num{width:64px;height:64px;font-size:26px}.info{grid-template-columns:minmax(0,1fr);gap:2px}.info dd{margin-bottom:10px}header .btn{display:none}}
+@media(prefers-reduced-motion:reduce){.track{animation:none}.btn{transition:none}}
+</style>
+</head>
+<body>
+<div class="notice">Agora também com quiropraxia em atendimento completo. <a href="#quiropraxia">Saiba mais</a></div>
+<header>
+  <div class="wrap">
+    <a class="logo" href="#inicio"><b>MOVE</b><small>Fisioterapia &amp; Performance</small></a>
+    <nav aria-label="Seções"><a href="#tratamentos">Tratamentos</a><a href="#primeira">Primeira consulta</a><a href="#metodo">Método</a><a href="#quiropraxia">Quiropraxia</a><a href="#recovery">Recovery Sport</a><a href="#local">Onde estamos</a></nav>
+    <a class="btn go" href="https://wa.me/5573999903106?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20agendar">Agendar</a>
+  </div>
+</header>
+
+<main>
+<section class="band hero" id="inicio">
+  <div class="wrap">
+    <div>
+      <h1>Menos dor. Mais movimento.</h1>
+      <p class="lead">Fisioterapia moderna em Porto Seguro para quem quer se livrar da dor, voltar ao esporte e manter o corpo forte por muitos anos.</p>
+      <div class="ctas">
+        <a class="btn go" href="https://wa.me/5573999903106?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20agendar">Agendar consulta</a>
+        <a class="btn out" href="#tratamentos">Ver tratamentos</a>
+      </div>
+      <div class="rating"><span class="stars" aria-label="5 estrelas">★★★★★</span><span><b>5,0 no Google</b> · 21 avaliações · +7 mil vidas desde 2016</span></div>
+    </div>
+    <div class="pics">
+      <div class="ph" data-src="fotos/hero.jpg" data-alt="Atendimento"></div>
+      <div class="ph" data-src="fotos/treino.jpg" data-alt="Treino"></div>
+    </div>
+  </div>
+</section>
+
+<div class="ticker" aria-label="Dores e lesões que tratamos"><div class="track" id="track"></div></div>
+
+<section class="band" id="tratamentos">
+  <div class="wrap">
+    <div class="head">
+      <h2>Do primeiro alívio ao alto rendimento</h2>
+      <p class="mute">Atendimento sempre individual, um paciente por fisioterapeuta, com o tratamento certo para o seu momento.</p>
+    </div>
+    <div class="cards" id="cards"></div>
+  </div>
+</section>
+
+<section class="band first" id="primeira">
+  <div class="wrap">
+    <div class="offer">
+      <div class="ph" data-src="fotos/avaliacao.jpg" data-alt="Primeira consulta"></div>
+      <div class="body">
+        <span class="pill">Cerca de 60 minutos</span>
+        <h2 style="margin-top:18px">Sua primeira consulta na MOVE</h2>
+        <p class="mute" style="margin-top:14px">Uma hora só sua, para entender o que está acontecendo e já começar a tratar.</p>
+        <ul class="checks">
+          <li>Conversa sobre sua história, sua dor e seus objetivos</li>
+          <li>Avaliação completa do movimento e da força</li>
+          <li>Tratamento já na primeira sessão</li>
+          <li>Plano de tratamento feito para o seu caso</li>
+          <li>Orientações e exercícios para fazer em casa</li>
+        </ul>
+        <div class="ctas"><a class="btn go" href="https://wa.me/5573999903106?text=Ol%C3%A1!%20Quero%20agendar%20minha%20primeira%20consulta">Agendar primeira consulta</a></div>
+        <p class="mute" style="font-size:14px;margin-top:14px">Não precisa de pedido médico. Traga seus exames, se tiver.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="metodo">
+  <div class="wrap">
+    <div class="head">
+      <h2>O método MOVE</h2>
+      <p class="mute">Tratamos a dor através do movimento. Nosso corpo foi feito para se mover e estar forte, e a gente conduz esse caminho no seu ritmo, com segurança.</p>
+    </div>
+    <div class="method" id="method"></div>
+  </div>
+</section>
+
+<section class="band big">
+  <div class="wrap bigrow">
+    <div class="ph" data-src="fotos/thiago.jpg" data-alt="Dr. Thiago Carneiro"></div>
+    <div>
+    <p class="q">"Casos simples e, principalmente, os mais complexos: é isso que a gente mais resolve aqui."</p>
+    <p class="by">Dr. Thiago Carneiro, especialista em fisioterapia esportiva, mais de 10 anos de experiência</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="quiropraxia">
+  <div class="wrap split">
+    <div class="ph quiro" data-src="fotos/quiropraxia.jpg" data-video="fotos/quiro.mp4" data-alt="Dr. Thiago Carneiro fazendo quiropraxia"></div>
+    <div>
+      <span class="pill">Quiropraxia</span>
+      <h2 style="margin-top:18px">Muito além da manipulação</h2>
+      <p class="mute" style="margin-top:16px">Atendimento completo de 1h a 1h20 com o Dr. Thiago Carneiro, formação internacional em quiropraxia, unindo a técnica a todo o repertório da fisioterapia esportiva. Na primeira sessão ele já avalia e trata.</p>
+      <div class="tags"><span>Dor lombar</span><span>Dor no pescoço</span><span>Dor de cabeça cervical</span><span>Costas e ciática</span></div>
+      <p class="note">Casos como osteoporose, uso de anticoagulante, cirurgia recente na coluna ou perda de força são avaliados antes, para escolher a técnica mais segura.</p>
+      <div class="ctas"><a class="btn out" href="https://wa.me/5573999903106?text=Ol%C3%A1!%20Quero%20saber%20sobre%20a%20quiropraxia">Falar sobre quiropraxia</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" style="background:var(--lime)" id="historias">
+  <div class="wrap">
+    <div class="head">
+      <h2>Quem passa pela MOVE recomenda</h2>
+      <p class="mute"><span class="stars">★★★★★</span> 5,0 de 5 no Google, 21 avaliações. <a href="https://search.google.com/local/writereview?placeid=ChIJubm6izhtNgcRFJcBDwFEqgk">Deixe a sua</a></p>
+    </div>
+    <div class="revs" id="revs"></div>
+  </div>
+</section>
+
+<section class="band recov" id="recovery">
+  <div class="wrap split">
+    <div>
+      <span class="pill">Recovery Sport</span>
+      <h2 style="margin-top:18px">O recovery da MOVE no seu evento</h2>
+      <p class="mute" style="margin-top:16px">A Recovery Sport é a marca de recovery da MOVE nas provas e eventos esportivos da região: liberação, massagem desportiva e recuperação para atletas antes e depois de competir.</p>
+      <div class="ctas"><a class="btn go" href="https://wa.me/5573999903106?text=Ol%C3%A1!%20Quero%20o%20Recovery%20Sport%20no%20meu%20evento">Levar ao meu evento</a></div>
+    </div>
+    <div class="ph" data-src="fotos/recovery.jpg" data-alt="Recovery Sport"></div>
+  </div>
+</section>
+
+<section class="band" id="local" style="padding-top:0">
+  <div class="wrap">
+    <h2>Onde estamos</h2>
+    <div class="loc">
+      <div class="loccard">
+        <span class="pill">Aberto seg, qua e sex</span>
+        <h3>MOVE Porto Seguro</h3>
+        <dl class="info">
+          <dt>Endereço</dt><dd>Av. Valdívio Gonçalves Costa, 1740, Cambolo (referência: Performance Cambolo)</dd>
+          <dt>Horário</dt><dd>7h às 19h, sem fechar para o almoço</dd>
+          <dt>WhatsApp</dt><dd>(73) 99990-3106, respostas todos os dias</dd>
+          <dt>Atendemos</dt><dd>Porto Seguro, Arraial d'Ajuda e Trancoso</dd>
+          <dt>Pagamento</dt><dd>Pix, cartão, Pix parcelado e boleto, até 6x sem juros</dd>
+        </dl>
+        <div class="ctas"><a class="btn go" href="https://wa.me/5573999903106">Falar no WhatsApp</a><a class="btn out" href="https://www.google.com/maps/place/?q=place_id:ChIJubm6izhtNgcRFJcBDwFEqgk">Como chegar</a></div>
+      </div>
+      <div class="ph" data-src="fotos/espaco.jpg" data-alt="Espaço da clínica"></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="duvidas" style="border-top:1px solid var(--line)">
+  <div class="wrap split" style="align-items:start">
+    <div><h2>Perguntas frequentes</h2><p class="mute" style="margin-top:14px">Não achou o que procura? Chame no WhatsApp.</p></div>
+    <div id="faq"></div>
+  </div>
+</section>
+
+<section class="band final">
+  <div class="wrap">
+    <h2>Hora de cuidar do seu corpo com quem entende de movimento</h2>
+    <div class="ctas"><a class="btn go" href="https://wa.me/5573999903106?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20agendar">Agendar consulta</a><a class="btn out" href="#tratamentos">Ver tratamentos</a></div>
+  </div>
+</section>
+</main>
+
+<footer class="band">
+  <div class="wrap">
+    <div><b>MOVE Fisioterapia &amp; Performance</b>Menos dor e mais saúde através do movimento. Desde 2016.</div>
+    <div><b>Explore</b><a href="#tratamentos">Tratamentos</a><br><a href="#quiropraxia">Quiropraxia</a><br><a href="#recovery">Recovery Sport</a></div>
+    <div><b>Contato</b>WhatsApp (73) 99990-3106<br><a href="https://www.instagram.com/move.fisio/">Instagram @move.fisio</a></div>
+    <div><b>Endereço</b>Av. Valdívio Gonçalves Costa, 1740, Cambolo, Porto Seguro-BA</div>
+  </div>
+  <div class="wrap"><p class="fine">Responsável técnico: Dr. Thiago Carneiro da Silva, fisioterapeuta, CREFITO-7 268797-F.</p></div>
+</footer>
+<a class="btn go wa" href="https://wa.me/5573999903106?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20agendar">WhatsApp</a>
+
+<script>
+{
+const dores=["Dor lombar","Hérnia de disco","Dor no ombro","Lesão no joelho","Pós-operatório de LCA","Tendinite","Dor no pescoço","Fascite plantar","Entorse de tornozelo","Ciática","Lesão muscular","Dor de cabeça cervical"];
+const t=document.getElementById('track');const one=dores.map(d=>`<span>${d}</span>`).join('');t.innerHTML=one+one;
+const ic={run:'M5 19l4-6 3 3 4-7 3 4',bone:'M12 3v18M7 8h10M7 16h10',plus:'M12 4v16M4 12h16',spine:'M12 3c-4 3 4 6 0 9s4 6 0 9',needle:'M5 19L19 5M15 5h4v4',hand:'M4 14c3-5 6 3 8-2s5 2 8-2',wave:'M3 12c3-4 6 4 9 0s6 4 9 0',ice:'M12 3v18M5 7l14 10M19 7L5 17'};
+const tr=[["Fisioterapia esportiva","Lesões no esporte, retorno seguro e performance.","run"],["Fisioterapia ortopédica","Coluna, ombro, joelho e articulações.","bone"],["Pré e pós-operatório","Preparar o corpo e reabilitar por completo.","plus"],["Quiropraxia","Coluna, pescoço e costas em atendimento completo.","spine"],["Dry needling","Pontos de tensão e lesões musculares.","needle"],["Liberação miofascial","Menos tensão, mais mobilidade.","hand"],["Massagem desportiva","Recuperação e preparo para quem treina.","wave"],["Recovery esportivo","Recuperação pós-treino e pós-prova.","ice"]];
+const svg=d=>`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${ic[d]}" fill="none" stroke="#34383d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+document.getElementById('cards').innerHTML=tr.map(x=>`<a class="card" href="https://wa.me/5573999903106?text=${encodeURIComponent('Olá! Quero saber sobre '+x[0].toLowerCase())}"><span class="ico">${svg(x[2])}</span><h3>${x[0]}</h3><p>${x[1]}</p><span class="more">Saiba mais →</span></a>`).join('');
+const me=[["Avaliar","Sua história, a dor e o que você quer voltar a fazer.","avaliar"],["Aliviar","Terapia manual, quiropraxia e o que o caso pedir.","aliviar"],["Mover","Exercícios no seu ritmo para o corpo confiar de novo.","mover"],["Fortalecer","Força e autonomia para a dor não voltar.","fortalecer"]];
+document.getElementById('method').innerHTML=me.map((m,i)=>`<div><div class="num">${i+1}</div><small>Passo ${i+1}</small><h3>${m[0]}</h3><p>${m[1]}</p></div>`).join('');
+const rv=["Profissionais atenciosos e competentes!","Melhor atendimento da cidade... está de parabéns!","Simplesmente incrível, trabalho de primeira qualidade!!"];
+document.getElementById('revs').innerHTML=rv.map(r=>`<figure><span class="stars" aria-label="5 estrelas">★★★★★</span><blockquote>${r}</blockquote><figcaption>Paciente · avaliação no Google</figcaption></figure>`).join('');
+const fq=[["Precisa de pedido médico?","Não. Você pode agendar direto a primeira consulta."],["Atendem plano de saúde?","Atendemos particular e emitimos recibo para reembolso do seu plano."],["Quanto dura a consulta?","Cerca de 1 hora; a quiropraxia, de 1h a 1h20."],["Quantas sessões vou precisar?","Depende do seu caso e é definido depois da avaliação."],["Quais são os valores?","Nossa equipe apresenta todas as opções de planos de tratamento pelo WhatsApp."],["Fazem atendimento em casa?","Sim, com agendamento prévio."]];
+document.getElementById('faq').innerHTML=fq.map(f=>`<details><summary>${f[0]}</summary><p>${f[1]}</p></details>`).join('');
+for(const el of document.querySelectorAll('.ph[data-src]')){
+  const img=new Image();img.alt=el.dataset.alt;img.loading='lazy';
+  el.classList.add('empty');
+  img.onload=()=>{el.classList.remove('empty');el.appendChild(img)};
+  img.src=el.dataset.src;
+}
+for(const el of document.querySelectorAll('.ph[data-video]')){
+  try{const v=document.createElement('video');v.muted=true;v.defaultMuted=true;v.loop=true;v.autoplay=true;v.playsInline=true;
+  v.setAttribute('muted','');v.setAttribute('playsinline','');v.setAttribute('aria-hidden','true');
+  let u=el.dataset.video;
+  if(u.startsWith('data:')){const b=atob(u.split(',')[1]);const a=new Uint8Array(b.length);for(let i=0;i<b.length;i++)a[i]=b.charCodeAt(i);u=URL.createObjectURL(new Blob([a],{type:'video/mp4'}))}
+  v.addEventListener('playing',()=>v.classList.add('on'));
+  v.src=u;el.appendChild(v);v.play&&v.play().catch(()=>{});}catch(e){}
+}
+}
+</script>
+</body>
+</html>
