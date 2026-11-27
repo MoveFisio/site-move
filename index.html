@@ -329,9 +329,10 @@ document.getElementById('revs').innerHTML=rv.map(r=>`<figure><span class="stars"
 const fq=[["Precisa de pedido médico?","Não. Você pode agendar direto a primeira consulta."],["Atendem plano de saúde?","Atendemos particular e emitimos recibo para reembolso do seu plano."],["Quanto dura a consulta?","Cerca de 1 hora; a quiropraxia, de 1h a 1h20."],["Quantas sessões vou precisar?","Depende do seu caso e é definido depois da avaliação."],["Quais são os valores?","Nossa equipe apresenta todas as opções de planos de tratamento pelo WhatsApp."],["Fazem atendimento em casa?","Sim, com agendamento prévio."]];
 document.getElementById('faq').innerHTML=fq.map(f=>`<details><summary>${f[0]}</summary><p>${f[1]}</p></details>`).join('');
 for(const el of document.querySelectorAll('.ph[data-src]')){
-  const img=new Image();img.alt=el.dataset.alt;img.loading='lazy';
+  const img=document.createElement('img');img.alt=el.dataset.alt;img.loading='lazy';img.decoding='async';
   el.classList.add('empty');
-  img.onload=()=>{el.classList.remove('empty');el.appendChild(img)};
+  img.onload=()=>el.classList.remove('empty');
+  el.appendChild(img);
   img.src=el.dataset.src;
 }
 for(const el of document.querySelectorAll('.ph[data-video]')){
